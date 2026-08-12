@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-<img src="../assets/img/new.png" alt="img" width="60"/> Our paper "Improving Automated Program Verification for Java Programs with Fuzzing" got accpted to ASYDE'25, co-located with ASE'25 <br>
+Our paper "Improving Automated Program Verification for Java Programs with Fuzzing" got accpted to ASYDE'25, co-located with ASE'25 <br>
