@@ -6,11 +6,13 @@ description: #Materials for courses you taught. Replace this text with your desc
 nav: true
 nav_order: 5
 ---
-* **Spring 2026 - Egyptian University of Informatics**
-	- *CS 495* Software Validation and Verification
+* **Fall 2026 - Egyptian University of Informatics**
+	- *C-CS213* Data Structures
+* **Spring 2026, Fall 2026 - Egyptian University of Informatics**
+	- *C-SW421* Software Testing and Reliability
 * **Spring 2025, 2026 - Ain Shams University**
 	- *FNI 422* Algorithms
-* **Fall 2024, Fall 2025 - Ain Shams University**
+* **Fall 2024, Fall 2025, Fall 2026 - Ain Shams University**
 	- *FNI 421* Mobile Computing
 * **Fall 2021 - University of Minnesota Graduate Instructor**
 	- *CSCI 1133* Introduction to Computing and Programming Concepts

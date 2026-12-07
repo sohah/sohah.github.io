@@ -6,6 +6,9 @@ description: #Materials for courses you taught. Replace this text with your desc
 nav: true
 nav_order: 5
 ---
+* **2027**
+	- LLM4Code PC Member
+    - ASU Examination-Committee Chair
 * **2026**
 	- ISSTA PC Member
     - ISSTA/SPLASH Demo/SRC/Poster Track Co-Chair
